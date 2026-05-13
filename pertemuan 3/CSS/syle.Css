@@ -1,0 +1,11 @@
+div{
+    background-color:yellowgreen;
+    border: 1px solid indianred;
+    border-radius: 20px 30px;
+    padding: 25px;
+    margin: 25px;
+    position: static;
+}
+p{
+    color:green;
+}

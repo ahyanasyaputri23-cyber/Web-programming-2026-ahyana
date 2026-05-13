@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <style>
+        :root {
+    --primary-color: #90a594;
+    --text-color: #ffffff;
+    --hover-color: #dddddd;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+aside {
+    width: 250px;
+    background-color: var(--primary-color);
+    padding: 20px;
+    height: 100vh;
+}
+
+ul.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+ul.sidebar-menu li {
+    margin-bottom: 5px;
+}
+
+ul.sidebar-menu a {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    background-color: rgb(6, 83, 12);
+    border-bottom: 1px solid rgb(117, 107, 107);
+    padding: 10px;
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+ul.sidebar-menu a:hover {
+    background-color: var(--hover-color);
+    color: #000;
+}
+
+ul.sidebar-menu a i {
+    margin-right: 10px;
+    transition: transform 0.3s;
+}
+
+ul.sidebar-menu a:hover i {
+    transform: rotateY(180deg);
+}
+
+a {
+    text-decoration: none;
+}
+
+.profile-image,
+.user-name {
+    text-align: center;
+    color: var(--text-color);
+}
+
+    </style>
+</head>
+<body>
+   <nav></nav>
+   <aside>
+   <div class="profile-image"><img src="../PERTEMUAN 6/FOTO.png" alt="Profile"></div>
+
+    <div class="user-name">AHYANA SYAPUTRI</div>
+    <ul class="sidebar-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Profile</a></li>
+        <li><a href="#">Post</a></li>
+        <li><a href="#">Setting</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+   </aside>
+   <main></main>
+   <footer></footer>
+ 
+</body>
+</html>

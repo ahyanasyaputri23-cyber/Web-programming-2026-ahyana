@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+}
+
+#div1 {
+    height: 100px;
+    widht: 100px;
+    background-color: blueviolet;
+    position: relative;
+    top: 100px;
+    left: 100px;
+} 
+
+#div2 {
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+    position: relative;
+}
+
+#div3 {
+  height: 100px;
+    width: 100px;
+    background-color: yellowgreen;
+    position: relative;  
+}
+
+#div4 {
+   height: 100px;
+    width: 100px;
+    background-color: plum;
+    position: relative;   
+}
